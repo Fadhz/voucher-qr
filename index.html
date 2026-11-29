@@ -8,13 +8,13 @@
 <script defer src="vendor/jsQR.js"></script><script defer src="app.js"></script>
 </head>
 <body><main>
-<header><span class="brand">NET.LINK <span>/ HOTSPOT</span></span><span class="badge">QR SCANNER</span></header>
-<section class="intro"><p class="eyebrow">VOUCHER WI-FI</p><h1>Pindai. Masuk.<br>Terhubung.</h1><p>Hubungkan ponsel ke Wi-Fi hotspot, lalu arahkan kamera ke QR pada voucher Anda.</p></section>
+<header><span class="brand">LINK.NET <span>/ HOTSPOT</span></span><span class="badge">QR SCANNER</span></header>
+<section class="intro"><p class="eyebrow">VOUCHER WI-FI</p><h1>Pindai Masuk.<br>Terhubung.</h1><p>Hubungkan ponsel ke Wi-Fi hotspot, lalu arahkan kamera ke QR pada voucher Anda.</p></section>
 <section class="scanner" aria-label="Pemindai QR voucher">
 <div class="viewport"><video id="video" autoplay muted playsinline aria-label="Pratinjau kamera"></video><div id="placeholder"><span class="qr-icon">▦</span><p>Kamera siap digunakan</p><small>Izinkan akses kamera saat diminta.</small></div><div class="frame" aria-hidden="true"></div><span id="camera-label">KAMERA BELAKANG</span></div>
 <div class="controls"><p id="status" role="status" aria-live="polite">Tekan Mulai kamera untuk memindai voucher.</p><button id="start" class="primary">Mulai kamera</button><div class="row"><button id="switch">Ganti kamera</button><button id="stop">Hentikan</button></div><label class="upload" for="photo">Atau pilih foto QR voucher<input type="file" id="photo" accept="image/*"></label></div>
 </section>
 <section id="result" class="result" hidden><span class="eyebrow">QR TERBACA</span><h2>Voucher siap dibuka</h2><p>Alamat tujuan: <strong id="destination"></strong></p><p class="muted">Pastikan alamat ini adalah hotspot Anda.</p><button id="open" class="primary">Buka login Wi-Fi</button><button id="again">Pindai ulang</button></section>
-<aside><b>Belum berhasil?</b><p>Gunakan QR voucher Mikhmon yang berisi alamat login. Pastikan pencahayaan cukup dan seluruh QR masuk ke dalam bingkai.</p></aside>
+<aside><b>Belum berhasil?</b><p>Gunakan QR voucher yang berisi alamat login. Pastikan pencahayaan cukup dan seluruh QR masuk ke dalam bingkai.</p></aside>
 <footer>Pemindaian diproses di ponsel Anda.<br>Foto dan isi voucher tidak dikirim ke server.</footer>
 </main><canvas id="canvas" hidden></canvas></body></html>
